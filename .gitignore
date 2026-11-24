@@ -32,3 +32,5 @@ results/judge_copies/
 # Paper sources and PDFs (arXiv / TMLR), kept out of the code repository
 arxiv/
 ipm/
+osnem/
+ipm_backup_*/
